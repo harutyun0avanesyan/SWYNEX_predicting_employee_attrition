@@ -1,0 +1,12 @@
+# Dataset files
+train.csv
+test.csv
+submission.csv
+sample_submission.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
