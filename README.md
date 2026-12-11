@@ -21,7 +21,7 @@ The objective is to develop a binary classification model capable of predicting 
 - Validation split: 20%
 - Random state: 42
 
-**Kaggle Competition:** [Insert Kaggle Competition URL](https://www.kaggle.com/competitions/playground-series-s6e12/overview)
+**Kaggle Competition:** [Kaggle Competition URL](https://www.kaggle.com/competitions/playground-series-s6e12/overview)
 
 ## 🛠️ Technologies & Libraries
 
