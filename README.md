@@ -1,5 +1,5 @@
 # Employee Attrition Prediction | Machine Learning
-
+ 
 A machine learning classification project that predicts **employee attrition** based on demographic, professional, financial, and workplace-related characteristics.
 
 The project focuses on building and comparing two classification models, Logistic Regression and LightGBM, through a structured machine learning workflow, from initial data validation and preprocessing to model evaluation, comparison, and prediction submission.
